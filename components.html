@@ -85,6 +85,7 @@
   .site-header .container{height:64px;display:flex;align-items:center;justify-content:space-between;}
   .logo{font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;letter-spacing:.02em;}
   .logo-note{font-size:12px;color:var(--waku-text-secondary);margin-left:8px;}
+  .logo-img{height:28px;width:auto;display:block;}
   .site-nav{display:flex;gap:24px;align-items:center;}
   .site-nav a{color:var(--waku-text-primary);text-decoration:none;font-size:16px;display:inline-flex;align-items:center;gap:8px;}
   .site-nav a .dot{width:8px;height:8px;border-radius:50%;background:var(--waku-accent);display:none;}
@@ -336,7 +337,7 @@
 <!-- ===== Header ===== -->
 <header class="site-header">
   <div class="container">
-    <div class="logo">WAKU<span class="logo-note">ロゴはSVGで制作予定（仮テキスト）</span></div>
+    <div class="logo"><img src="logo.svg" alt="WAKU" class="logo-img"></div>
     <nav class="site-nav">
       <a href="intro.html">はじめに</a>
       <a href="styles.html"><span class="dot"></span>スタイル</a>
@@ -432,7 +433,7 @@
     <hr class="divider-weak">
 
     <h3 class="sub-head" id="c-header">Header</h3>
-    <p class="note">このページ上部のヘッダー自体がサンプルです。背景は白、下の線は黒の細い線、高さ64px。左にロゴ（SVGで制作予定、今は仮テキスト）、右にメニュー。現在地のメニューにはビビットグリーンの小さな丸印が付きます。メニューの項目はサイトごとに決めます（ポートフォリオでは Works／About／Contact、このドキュメントサイトでは スタイル／コンポーネント）。スマホではメニューを塗りアイコンのボタンに集約します。</p>
+    <p class="note">このページ上部のヘッダー自体がサンプルです。背景は白、下の線は黒の細い線、高さ64px。左にロゴ（SVG）、右にメニュー。現在地のメニューにはビビットグリーンの小さな丸印が付きます。メニューの項目はサイトごとに決めます（ポートフォリオでは Works／About／Contact、このドキュメントサイトでは スタイル／コンポーネント）。スマホではメニューを塗りアイコンのボタンに集約します。</p>
 
     <h3 class="sub-head" id="c-heading">Heading</h3>
     <p class="note" style="margin-bottom:16px;">セクション見出し（26px太字）の左に、ビビットグリーンの小さな丸印を付けます。このページの「基本要素」「コンポーネント」の見出しがその形です。</p>
